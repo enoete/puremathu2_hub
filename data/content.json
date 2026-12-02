@@ -36,10 +36,10 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2026-12-02T19:36:05.119Z",
+  "generatedAt": "2026-12-02T19:36:50.309Z",
   "sourceBin": "6ab08678ffd5d160531dc2fb",
   "topicCount": 14,
-  "failures": 1,
+  "failures": 0,
   "topics": [
     {
       "id": "differentiation",
@@ -99,7 +99,7 @@
         "sections": 8,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:02.059Z"
+      "fetchedAt": "2026-12-02T19:36:47.539Z"
     },
     {
       "id": "differentiation-classwork",
@@ -148,7 +148,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:02.165Z"
+      "fetchedAt": "2026-12-02T19:36:47.613Z"
     },
     {
       "id": "partial-fractions",
@@ -209,7 +209,7 @@
         "sections": 9,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:02.327Z"
+      "fetchedAt": "2026-12-02T19:36:47.759Z"
     },
     {
       "id": "partial-fractions-classwork",
@@ -256,7 +256,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:02.452Z"
+      "fetchedAt": "2026-12-02T19:36:48.056Z"
     },
     {
       "id": "integration",
@@ -324,7 +324,7 @@
         "sections": 11,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:02.658Z"
+      "fetchedAt": "2026-12-02T19:36:48.240Z"
     },
     {
       "id": "integration-classwork",
@@ -369,7 +369,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:02.783Z"
+      "fetchedAt": "2026-12-02T19:36:48.311Z"
     },
     {
       "id": "reduction-formulae",
@@ -425,7 +425,7 @@
         "sections": 9,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:02.975Z"
+      "fetchedAt": "2026-12-02T19:36:48.567Z"
     },
     {
       "id": "reduction-formulae-classwork",
@@ -470,7 +470,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:03.108Z"
+      "fetchedAt": "2026-12-02T19:36:48.700Z"
     },
     {
       "id": "trapezium-rule",
@@ -526,7 +526,7 @@
         "sections": 11,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:03.293Z"
+      "fetchedAt": "2026-12-02T19:36:48.875Z"
     },
     {
       "id": "trapezium-rule-classwork",
@@ -571,7 +571,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:03.441Z"
+      "fetchedAt": "2026-12-02T19:36:49.051Z"
     },
     {
       "id": "complex-numbers",
@@ -626,7 +626,7 @@
         "sections": 14,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:03.974Z"
+      "fetchedAt": "2026-12-02T19:36:49.639Z"
     },
     {
       "id": "complex-numbers-classwork",
@@ -673,7 +673,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T19:36:04.336Z"
+      "fetchedAt": "2026-12-02T19:36:49.780Z"
     },
     {
       "id": "hunt-the-power",
@@ -716,22 +716,52 @@
         "sections": 3,
         "updated": "2026-09-30"
       },
-      "fetchedAt": "2026-12-02T19:36:04.536Z"
+      "fetchedAt": "2026-12-02T19:36:49.937Z"
     },
     {
       "id": "module1-revision",
       "url": "https://enoete.github.io/puremathu2_14/",
       "title": "Module 1 TL;DR Revision",
-      "blurb": "",
+      "blurb": "Module 1 on one page, then a timed Paper 1 (15 MCQs) and Paper 2 (9 questions, 51 marks) with hints and mark schemes.",
       "number": 7,
       "status": "live",
-      "tags": [],
+      "tags": [
+        "Complex numbers",
+        "Differentiation",
+        "Partial fractions",
+        "Integration",
+        "Trapezium rule"
+      ],
       "accent": "#2557D6",
       "icon": "",
       "kind": "",
       "of": "",
-      "meta": {},
-      "fetchedAt": "2026-12-02T19:36:04.630Z"
+      "meta": {
+        "title": "Module 1 TL;DR Revision",
+        "description": "Module 1 on one page, then a timed Paper 1 (15 MCQs) and Paper 2 (9 questions, 51 marks) with hints and mark schemes.",
+        "image": "",
+        "siteName": "Pure Math Unit 2 · CFBC",
+        "themeColor": "#2557D6",
+        "duration": "120 min",
+        "difficulty": "Revision",
+        "objectives": "5",
+        "questions": "24",
+        "topics": [
+          "Complex numbers",
+          "Differentiation",
+          "Partial fractions",
+          "Integration",
+          "Trapezium rule"
+        ],
+        "activities": [
+          "TL;DR summary",
+          "Paper 1 MCQ",
+          "Paper 2 structured"
+        ],
+        "sections": 3,
+        "updated": "2026-12-02"
+      },
+      "fetchedAt": "2026-12-02T19:36:50.078Z"
     }
   ]
 }
