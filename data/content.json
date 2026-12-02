@@ -36,10 +36,10 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2026-12-02T05:47:51.072Z",
+  "generatedAt": "2026-12-02T19:36:05.119Z",
   "sourceBin": "6ab08678ffd5d160531dc2fb",
-  "topicCount": 13,
-  "failures": 0,
+  "topicCount": 14,
+  "failures": 1,
   "topics": [
     {
       "id": "differentiation",
@@ -99,7 +99,7 @@
         "sections": 8,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:47.805Z"
+      "fetchedAt": "2026-12-02T19:36:02.059Z"
     },
     {
       "id": "differentiation-classwork",
@@ -148,7 +148,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:47.914Z"
+      "fetchedAt": "2026-12-02T19:36:02.165Z"
     },
     {
       "id": "partial-fractions",
@@ -209,7 +209,7 @@
         "sections": 9,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:48.103Z"
+      "fetchedAt": "2026-12-02T19:36:02.327Z"
     },
     {
       "id": "partial-fractions-classwork",
@@ -256,7 +256,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:48.251Z"
+      "fetchedAt": "2026-12-02T19:36:02.452Z"
     },
     {
       "id": "integration",
@@ -324,7 +324,7 @@
         "sections": 11,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:48.832Z"
+      "fetchedAt": "2026-12-02T19:36:02.658Z"
     },
     {
       "id": "integration-classwork",
@@ -369,7 +369,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:49.386Z"
+      "fetchedAt": "2026-12-02T19:36:02.783Z"
     },
     {
       "id": "reduction-formulae",
@@ -425,7 +425,7 @@
         "sections": 9,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:49.617Z"
+      "fetchedAt": "2026-12-02T19:36:02.975Z"
     },
     {
       "id": "reduction-formulae-classwork",
@@ -470,7 +470,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:49.811Z"
+      "fetchedAt": "2026-12-02T19:36:03.108Z"
     },
     {
       "id": "trapezium-rule",
@@ -526,7 +526,7 @@
         "sections": 11,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:50.011Z"
+      "fetchedAt": "2026-12-02T19:36:03.293Z"
     },
     {
       "id": "trapezium-rule-classwork",
@@ -571,7 +571,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:50.210Z"
+      "fetchedAt": "2026-12-02T19:36:03.441Z"
     },
     {
       "id": "complex-numbers",
@@ -626,7 +626,7 @@
         "sections": 14,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:50.491Z"
+      "fetchedAt": "2026-12-02T19:36:03.974Z"
     },
     {
       "id": "complex-numbers-classwork",
@@ -673,7 +673,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2026-12-02T05:47:50.635Z"
+      "fetchedAt": "2026-12-02T19:36:04.336Z"
     },
     {
       "id": "hunt-the-power",
@@ -716,7 +716,22 @@
         "sections": 3,
         "updated": "2026-09-30"
       },
-      "fetchedAt": "2026-12-02T05:47:50.732Z"
+      "fetchedAt": "2026-12-02T19:36:04.536Z"
+    },
+    {
+      "id": "module1-revision",
+      "url": "https://enoete.github.io/puremathu2_14/",
+      "title": "Module 1 TL;DR Revision",
+      "blurb": "",
+      "number": 7,
+      "status": "live",
+      "tags": [],
+      "accent": "#2557D6",
+      "icon": "",
+      "kind": "",
+      "of": "",
+      "meta": {},
+      "fetchedAt": "2026-12-02T19:36:04.630Z"
     }
   ]
 }
