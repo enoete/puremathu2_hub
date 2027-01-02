@@ -36,7 +36,7 @@
       "host": "enoete.github.io"
     }
   ],
-  "generatedAt": "2027-01-01T16:42:22.428Z",
+  "generatedAt": "2027-01-02T01:12:50.393Z",
   "sourceBin": "6ab08678ffd5d160531dc2fb",
   "topicCount": 14,
   "failures": 0,
@@ -99,7 +99,7 @@
         "sections": 8,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:20.891Z"
+      "fetchedAt": "2027-01-02T01:12:48.424Z"
     },
     {
       "id": "differentiation-classwork",
@@ -148,7 +148,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:20.974Z"
+      "fetchedAt": "2027-01-02T01:12:48.497Z"
     },
     {
       "id": "partial-fractions",
@@ -209,7 +209,7 @@
         "sections": 9,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.083Z"
+      "fetchedAt": "2027-01-02T01:12:48.601Z"
     },
     {
       "id": "partial-fractions-classwork",
@@ -256,7 +256,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.153Z"
+      "fetchedAt": "2027-01-02T01:12:48.667Z"
     },
     {
       "id": "integration",
@@ -324,7 +324,7 @@
         "sections": 11,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.291Z"
+      "fetchedAt": "2027-01-02T01:12:48.817Z"
     },
     {
       "id": "integration-classwork",
@@ -369,7 +369,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.345Z"
+      "fetchedAt": "2027-01-02T01:12:48.895Z"
     },
     {
       "id": "reduction-formulae",
@@ -425,7 +425,7 @@
         "sections": 9,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.490Z"
+      "fetchedAt": "2027-01-02T01:12:49.024Z"
     },
     {
       "id": "reduction-formulae-classwork",
@@ -470,7 +470,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.558Z"
+      "fetchedAt": "2027-01-02T01:12:49.270Z"
     },
     {
       "id": "trapezium-rule",
@@ -526,7 +526,7 @@
         "sections": 11,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.692Z"
+      "fetchedAt": "2027-01-02T01:12:49.400Z"
     },
     {
       "id": "trapezium-rule-classwork",
@@ -571,7 +571,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:21.771Z"
+      "fetchedAt": "2027-01-02T01:12:49.483Z"
     },
     {
       "id": "complex-numbers",
@@ -626,7 +626,7 @@
         "sections": 14,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:22.015Z"
+      "fetchedAt": "2027-01-02T01:12:49.693Z"
     },
     {
       "id": "complex-numbers-classwork",
@@ -673,7 +673,7 @@
         "sections": 3,
         "updated": "2026-09-21"
       },
-      "fetchedAt": "2027-01-01T16:42:22.122Z"
+      "fetchedAt": "2027-01-02T01:12:50.142Z"
     },
     {
       "id": "hunt-the-power",
@@ -716,7 +716,7 @@
         "sections": 3,
         "updated": "2026-09-30"
       },
-      "fetchedAt": "2027-01-01T16:42:22.172Z"
+      "fetchedAt": "2027-01-02T01:12:50.187Z"
     },
     {
       "id": "module1-revision",
@@ -761,7 +761,7 @@
         "sections": 3,
         "updated": "2026-12-02"
       },
-      "fetchedAt": "2027-01-01T16:42:22.231Z"
+      "fetchedAt": "2027-01-02T01:12:50.245Z"
     }
   ]
 }
